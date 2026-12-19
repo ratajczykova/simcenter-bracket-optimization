@@ -4,7 +4,7 @@
 
 Lightest possible aluminium mounting bracket that carries a 25 kg satellite payload through launch loads (+10G / −5G) with a factor of safety of at least 1.25, designed and verified with linear static FEA in Siemens Simcenter 3D.
 
-![Final optimized design, von Mises stress](images/round3_final_vonmises.png)
+![Final optimized design, von Mises stress](docs/round3_final_vonmises.png)
 
 ## Results at a glance
 
@@ -52,7 +52,7 @@ The final bracket uses 96% of its allowable stress: any lighter and it fails.
 
 | Baseline (+10G) | Round 1: pocket | Round 2: reinforced |
 |---|---|---|
-| ![](docs/images/baseline_lcA_10G_vonmises.png) | ![](docs/images/round1_pocket_vonmises.png) | ![](docs/images/round2_reinforced_vonmises.png) |
+| ![](docs/baseline_lcA_10G_vonmises.png) | ![](docs/round1_pocket_vonmises.png) | ![](docs/round2_reinforced_vonmises.png) |
 
 ### Key engineering insight
 
@@ -63,7 +63,7 @@ The bracket fails in **bending** at the L-corner. Cutting a pocket removes mater
 ```
 ├── docs/
 │   ├── Technical_Report.pdf      Full technical report
-│   └── images/                   Stress and displacement plots
+│   └── *.png                     Stress and displacement plots
 ├── presentation/                 Final pitch slides
 ├── results/
 │   ├── iterations.csv            Mass and stress for every round
