@@ -1,0 +1,5 @@
+round,change,mass_g,max_von_mises_mpa,verdict
+Baseline,Original geometry,106.4,485.58,FAIL
+Round 1,10 mm central pocket (Extrude Subtract),103.8,667.63,REJECTED
+Round 2,Base plate Offset Region +5 mm + 5 mm Edge Blends,142.9,141.20,PASS (heavy)
+Round 3,Base plate offset reduced to +3 mm,128.0,212.82,OPTIMAL
