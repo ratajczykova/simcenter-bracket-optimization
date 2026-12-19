@@ -88,8 +88,5 @@ python margin_of_safety.py --plot
 
 **DLInfinity** · SIDC 2026 (Siemens) Simulation Tech Trek
 
-- Your Name, [GitHub](https://github.com/your-username) · [LinkedIn](https://linkedin.com/in/your-profile)
-- Teammate Name
-
 ---
 *Simulations were run in Simcenter 3D Student Edition for educational purposes.*
