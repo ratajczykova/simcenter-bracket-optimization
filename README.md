@@ -4,7 +4,7 @@
 
 Lightest possible aluminium mounting bracket that carries a 25 kg satellite payload through launch loads (+10G / −5G) with a factor of safety of at least 1.25, designed and verified with linear static FEA in Siemens Simcenter 3D.
 
-![Final optimized design, von Mises stress](docs/images/round3_final_vonmises.png)
+![Final optimized design, von Mises stress](images/round3_final_vonmises.png)
 
 ## Results at a glance
 
